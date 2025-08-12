@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01 - 光影集</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        /* 基础样式 */
+        body {
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+        }
+        
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- 顶部导航 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800">光影集</a>
+            <div class="flex items-center space-x-4">
+                <button onclick="window.location='index.html'" class="bg-gray-200 hover:bg-gray-300 p-2 rounded-full transition-colors">
+                    <i class="fa fa-arrow-left text-gray-600"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 作品详情内容 -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+            <div class="md:flex">
+                <!-- 左侧大图 -->
+                <div class="md:w-3/5">
+                    <img src="https://s21.ax1x.com/2025/08/12/pVdzed1.jpg" alt="作品01" class="w-full h-auto">
+                </div>
+                
+                <!-- 右侧详情 -->
+                <div class="md:w-2/5 p-6 md:p-8">
+                    <h1 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">01</h1>
+                    <p class="text-gray-500 mb-6">摄影作品 | 2025年8月12日</p>
+                    
+                    <div class="mb-6">
+                        <h2 class="text-xl font-semibold mb-3 text-gray-800">作品描述</h2>
+                        <p class="text-gray-600 leading-relaxed">
+                            这是摄影作品集的第01号作品，展现了独特的视觉风格和构图理念。
+                            通过光影的巧妙运用，呈现出画面的层次感和艺术氛围。
+                        </p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h2 class="text-xl font-semibold mb-3 text-gray-800">拍摄参数</h2>
+                        <ul class="text-gray-600 space-y-1">
+                            <li><span class="font-medium">相机：</span>专业数码相机</li>
+                            <li><span class="font-medium">光圈：</span>f/5.6</li>
+                            <li><span class="font-medium">快门：</span>1/200s</li>
+                            <li><span class="font-medium">ISO：</span>200</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <button class="bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-full text-gray-700 transition-colors">
+                            <i class="fa fa-heart-o mr-2"></i>收藏
+                        </button>
+                        <button class="bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-full text-gray-700 transition-colors">
+                            <i class="fa fa-share-alt mr-2"></i>分享
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 相关推荐 -->
+        <div class="mt-12">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">相关作品</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                <a href="detail-02.html" class="block">
+                    <img src="https://s21.ax1x.com/2025/08/12/pVdzZZR.jpg" alt="作品02" class="w-full h-auto rounded-lg">
+                </a>
+                <a href="detail-03.html" class="block">
+                    <img src="https://s21.ax1x.com/2025/08/12/pVdzEL9.jpg" alt="作品03" class="w-full h-auto rounded-lg">
+                </a>
+                <a href="detail-04.html" class="block">
+                    <img src="https://s21.ax1x.com/2025/08/12/pVdzAsJ.jpg" alt="作品04" class="w-full h-auto rounded-lg">
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t mt-12 py-8">
+        <div class="container mx-auto px-4 text-center text-gray-500">
+            <p>© 2025 光影集 | 摄影作品展示</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-twitter"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-flickr"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

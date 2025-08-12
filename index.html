@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的摄影作品集</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        /* 基础样式 */
+        body {
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+        }
+        
+        /* 瀑布流布局优化 */
+       .grid {
+            display: grid;
+        }
+        
+       .break-inside-avoid {
+            break-inside: avoid;
+        }
+        
+        /* 图片悬停效果 */
+        img {
+            display: block;
+        }
+        
+        /* 响应式调整 */
+        @media (max-width: 640px) {
+           .grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+        
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- 顶部导航 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-800">光影集</h1>
+            <div class="flex items-center space-x-4">
+                <button class="bg-gray-200 hover:bg-gray-300 p-2 rounded-full transition-colors">
+                    <i class="fa fa-search text-gray-600"></i>
+                </button>
+                <button class="bg-gray-200 hover:bg-gray-300 p-2 rounded-full transition-colors">
+                    <i class="fa fa-user text-gray-600"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容：瀑布流 -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- 作品分类标签 -->
+        <div class="flex flex-wrap gap-2 mb-8">
+            <button class="px-4 py-2 bg-black text-white rounded-full text-sm">全部</button>
+            <button class="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded-full text-sm transition-colors">风景</button>
+            <button class="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded-full text-sm transition-colors">人像</button>
+            <button class="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded-full text-sm transition-colors">街头</button>
+            <button class="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded-full text-sm transition-colors">自然</button>
+        </div>
+
+        <!-- 瀑布流容器 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 auto-rows-auto">
+            <!-- 作品01 -->
+            <div class="mb-6 break-inside-avoid">
+                <a href="detail-01.html" class="block group">
+                    <div class="overflow-hidden rounded-lg mb-2">
+                        <img src="https://s21.ax1x.com/2025/08/12/pVdzed1.jpg" alt="作品01" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="font-medium text-gray-800">01</h3>
+                    <p class="text-sm text-gray-500">摄影作品 | 2025.08.12</p>
+                </a>
+            </div>
+
+            <!-- 作品02 -->
+            <div class="mb-6 break-inside-avoid">
+                <a href="detail-02.html" class="block group">
+                    <div class="overflow-hidden rounded-lg mb-2">
+                        <img src="https://s21.ax1x.com/2025/08/12/pVdzZZR.jpg" alt="作品02" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="font-medium text-gray-800">02</h3>
+                    <p class="text-sm text-gray-500">摄影作品 | 2025.08.12</p>
+                </a>
+            </div>
+
+            <!-- 作品03 -->
+            <div class="mb-6 break-inside-avoid">
+                <a href="detail-03.html" class="block group">
+                    <div class="overflow-hidden rounded-lg mb-2">
+                        <img src="https://s21.ax1x.com/2025/08/12/pVdzEL9.jpg" alt="作品03" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="font-medium text-gray-800">03</h3>
+                    <p class="text-sm text-gray-500">摄影作品 | 2025.08.12</p>
+                </a>
+            </div>
+
+            <!-- 作品04 -->
+            <div class="mb-6 break-inside-avoid">
+                <a href="detail-04.html" class="block group">
+                    <div class="overflow-hidden rounded-lg mb-2">
+                        <img src="https://s21.ax1x.com/2025/08/12/pVdzAsJ.jpg" alt="作品04" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="font-medium text-gray-800">04</h3>
+                    <p class="text-sm text-gray-500">摄影作品 | 2025.08.12</p>
+                </a>
+            </div>
+
+            <!-- 作品05 -->
+            <div class="mb-6 break-inside-avoid">
+                <a href="detail-05.html" class="block group">
+                    <div class="overflow-hidden rounded-lg mb-2">
+                        <img src="https://s21.ax1x.com/2025/08/12/pVdzkM4.jpg" alt="作品05" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="font-medium text-gray-800">05</h3>
+                    <p class="text-sm text-gray-500">摄影作品 | 2025.08.12</p>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t mt-12 py-8">
+        <div class="container mx-auto px-4 text-center text-gray-500">
+            <p>© 2025 光影集 | 摄影作品展示</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-twitter"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gray-600"><i class="fa fa-flickr"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
